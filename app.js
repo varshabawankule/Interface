@@ -1,5 +1,16 @@
 "use strict";
-// const cl= console.log;
+const cl = console.log;
+const num1 = document.getElementById('num1');
+const num2 = document.getElementById('num2');
+const addBtn = document.getElementById('addBtn');
+function addnum(n1, n2) {
+    return n1 + n2;
+}
+function onAdd() {
+    let result = addnum(+num1.value, +num2.value);
+    cl(result);
+}
+addBtn?.addEventListener('click', onAdd);
 let user1 = {
     fname: "jhon",
     lname: "Doe",
@@ -46,5 +57,25 @@ const employee = {
     company: {
         name: "Google",
         location: "Bangalore"
+    }
+};
+const company = {
+    name: "TCS",
+    department: {
+        name: "IT",
+        manager: {
+            name: "Amit",
+            age: 35,
+        }
+    }
+};
+const university = {
+    name: "Mumbai University",
+    faculty: {
+        name: "Engineering",
+        teacher: {
+            name: "Rahul Sharma",
+            subject: "TypeScript"
+        }
     }
 };
